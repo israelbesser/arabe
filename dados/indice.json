@@ -1,0 +1,78 @@
+{
+ "dias": [
+  1
+ ],
+ "temas": [
+  "Oi, tudo bem? Como você se chama?",
+  "De onde você é? Onde você mora?",
+  "Sim, não, por favor, desculpa, tudo bem",
+  "Eu quero… (bidd-): pedir café e chá",
+  "Números de 1 a 10 e quanto custa",
+  "Isto e aquilo: o que é isso? (hād, hāy)",
+  "Família: tenho, não tenho (ʕind-)",
+  "Onde fica? Aqui, ali, perto, longe",
+  "Revisão falada 1: conhecer alguém do começo ao fim",
+  "Trabalho: o que você faz? Eu trabalho com…",
+  "Hoje, amanhã, ontem; os dias da semana",
+  "Que horas são? Marcar um encontro",
+  "Verbo no presente: eu falo, eu entendo, eu moro (b-)",
+  "Línguas: falo um pouco de árabe, falo hebraico",
+  "Comer e beber: no restaurante",
+  "Gosto, não gosto (baḥibb)",
+  "No mercado: pesar, pechinchar, pagar",
+  "Revisão falada 2: um dia na cidade",
+  "Ir e vir: táxi, ônibus, a pé (rāyeḥ, jāy)",
+  "Pedir e dar direção: direita, esquerda, reto",
+  "Passado: o que você fez ontem?",
+  "Posso? Dá para…? Preciso de… (mumken, lāzem)",
+  "Tempo e clima; como foi o dia",
+  "Em casa: visita, convite, fórmulas de cortesia",
+  "Ao telefone e por mensagem de voz",
+  "Saúde: estou cansado, dói aqui, farmácia",
+  "Futuro: vou fazer (raḥ)",
+  "Contar uma história curta: e aí, depois, porque",
+  "Negócios simples: preço, quantidade, entrega",
+  "Revisão falada 3: conversa livre de 10 minutos"
+ ],
+ "socorro": [
+  {
+   "id": "s-01",
+   "ar": "ما فهمت.",
+   "tts": "ما فْهِمْت.",
+   "fon": "mā fhimt.",
+   "pt": "Não entendi.",
+   "duvida": "Frase de uso corrente; não foi conferida em fonte nesta rodada.",
+   "latim": "maa fhimt.",
+   "heb": "מַא פְהִמְת.",
+   "tipo": "socorro",
+   "dia": 0,
+   "audio": "audio/s-01.wav"
+  },
+  {
+   "id": "s-02",
+   "ar": "كمان مرّة.",
+   "tts": "كَمان مَرَّة.",
+   "fon": "kamān marrA.",
+   "pt": "De novo.",
+   "duvida": "Frase de uso corrente; não foi conferida em fonte nesta rodada.",
+   "latim": "ka-MAAN MAR-ra.",
+   "heb": "כַּמַאן מַרַה.",
+   "tipo": "socorro",
+   "dia": 0,
+   "audio": "audio/s-02.wav"
+  },
+  {
+   "id": "s-03",
+   "ar": "شوي شوي.",
+   "tts": "شْوَيّ شْوَيّ.",
+   "fon": "šwayy šwayy.",
+   "pt": "Devagar.",
+   "duvida": "Frase de uso corrente; não foi conferida em fonte nesta rodada.",
+   "latim": "chwayy chwayy.",
+   "heb": "שְׁוַיּ שְׁוַיּ.",
+   "tipo": "socorro",
+   "dia": 0,
+   "audio": "audio/s-03.wav"
+  }
+ ]
+}

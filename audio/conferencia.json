@@ -1,0 +1,274 @@
+[
+ {
+  "id": "d01-d01",
+  "ar": "مرحبا!",
+  "fon": "marḥaba!",
+  "ouvido": "مرحبا.",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-d02",
+  "ar": "أهلين! كيف حالَك؟",
+  "fon": "ʔahlēn! kīf ḥālak?",
+  "ouvido": "أهلين، كيف حالك؟",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-d03",
+  "ar": "منيح، الحمد لله. وإنتَ؟",
+  "fon": "mnīḥ, il-ḥamdilla. w-ʔinta?",
+  "ouvido": "منيح، الحمد لله. وأنت؟",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-d04",
+  "ar": "الحمد لله. شو اسمَك؟",
+  "fon": "il-ḥamdilla. šu ʔismak?",
+  "ouvido": "الحمد لله، شو اسمك؟",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-d05",
+  "ar": "أنا اسمي سامي. وإنتَ، شو اسمَك؟",
+  "fon": "ʔana ʔismi sāmi. w-ʔinta, šu ʔismak?",
+  "ouvido": "أنا اسمي سامي، وأنت شو اسمك؟",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-d06",
+  "ar": "اسمي إسرائيل. تشرّفنا.",
+  "fon": "ʔismi ʔisrāʔīl. tšarrafna.",
+  "ouvido": "إسمي إسرائيل، تشرفنا.",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-d07",
+  "ar": "تشرّفنا. شكراً!",
+  "fon": "tšarrafna. šukran!",
+  "ouvido": "تشرفنا، شكرا.",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-d08",
+  "ar": "يلا، مع السلامة.",
+  "fon": "yalla, maʕ is-salāmE.",
+  "ouvido": "يالا، مع السلامة.",
+  "nota": "REVER",
+  "formal": null
+ },
+ {
+  "id": "d01-f01",
+  "ar": "كيف حالَك؟",
+  "fon": "kīf ḥālak?",
+  "ouvido": "كيف حالك؟",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-f01-f",
+  "ar": "كيف حالِك؟",
+  "fon": "kīf ḥālek?",
+  "ouvido": "كيف حالك؟",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-f02",
+  "ar": "أنا منيح، الحمد لله. وإنتَ؟",
+  "fon": "ʔana mnīḥ, il-ḥamdilla. w-ʔinta?",
+  "ouvido": "أنا منيح، الحمد لله. وأنت؟",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-f02-f",
+  "ar": "أنا منيحة، الحمد لله. وإنتِ؟",
+  "fon": "ʔana mnīḥA, il-ḥamdilla. w-ʔinti?",
+  "ouvido": "أنا منيحة، الحمد لله. وأنتِ؟",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-f03",
+  "ar": "شو اسمَك؟",
+  "fon": "šu ʔismak?",
+  "ouvido": "شو اسمك؟",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-f03-f",
+  "ar": "شو اسمِك؟",
+  "fon": "šu ʔismek?",
+  "ouvido": "شو اسمك؟",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-f04",
+  "ar": "اسمي إسرائيل.",
+  "fon": "ʔismi ʔisrāʔīl.",
+  "ouvido": "Es me Israel.",
+  "nota": "REVER",
+  "formal": null
+ },
+ {
+  "id": "d01-f05",
+  "ar": "تشرّفنا.",
+  "fon": "tšarrafna.",
+  "ouvido": "تشرفنا.",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-f06",
+  "ar": "يلا، مع السلامة.",
+  "fon": "yalla, maʕ is-salāmE.",
+  "ouvido": "يلا مع السلامة.",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-p01",
+  "ar": "مرحبا",
+  "fon": "marḥaba",
+  "ouvido": "مرحبا",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-p02",
+  "ar": "أهلين",
+  "fon": "ʔahlēn",
+  "ouvido": "अहलेन",
+  "nota": "REVER",
+  "formal": null
+ },
+ {
+  "id": "d01-p03",
+  "ar": "كيف",
+  "fon": "kīf",
+  "ouvido": "Keith",
+  "nota": "REVER",
+  "formal": null
+ },
+ {
+  "id": "d01-p04",
+  "ar": "منيح",
+  "fon": "mnīḥ",
+  "ouvido": "منيح",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-p04-f",
+  "ar": "منيحة",
+  "fon": "mnīḥA",
+  "ouvido": "你好。",
+  "nota": "REVER",
+  "formal": null
+ },
+ {
+  "id": "d01-p05",
+  "ar": "الحمد لله",
+  "fon": "il-ḥamdilla",
+  "ouvido": "الحمد لله",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-p06",
+  "ar": "أنا",
+  "fon": "ʔana",
+  "ouvido": "أنا",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-p07",
+  "ar": "إنتَ",
+  "fon": "ʔinta",
+  "ouvido": "انت",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-p07-f",
+  "ar": "إنتِ",
+  "fon": "ʔinti",
+  "ouvido": "انت",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-p08",
+  "ar": "شو",
+  "fon": "šu",
+  "ouvido": "شو",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-p09",
+  "ar": "اسم",
+  "fon": "ʔisem",
+  "ouvido": "اسم",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-p10",
+  "ar": "شكراً",
+  "fon": "šukran",
+  "ouvido": "شكرا.",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "d01-p11",
+  "ar": "آه",
+  "fon": "ʔā",
+  "ouvido": "Oh.",
+  "nota": "REVER",
+  "formal": null
+ },
+ {
+  "id": "d01-p12",
+  "ar": "لأ",
+  "fon": "laʔ",
+  "ouvido": "La",
+  "nota": "REVER",
+  "formal": null
+ },
+ {
+  "id": "s-01",
+  "ar": "ما فهمت.",
+  "fon": "mā fhimt.",
+  "ouvido": null,
+  "nota": "SEM RESPOSTA",
+  "formal": null
+ },
+ {
+  "id": "s-02",
+  "ar": "كمان مرّة.",
+  "fon": "kamān marrA.",
+  "ouvido": "كمان مرة؟",
+  "nota": "ok",
+  "formal": null
+ },
+ {
+  "id": "s-03",
+  "ar": "شوي شوي.",
+  "fon": "šwayy šwayy.",
+  "ouvido": "شوي شوي",
+  "nota": "ok",
+  "formal": null
+ }
+]

@@ -1,0 +1,111 @@
+/* App de árabe do Israel. O mesmo desenho do app de tarefas: fundo branco, uma coluna, celular e PC. */
+:root {
+  --fundo: #ffffff; --faixa: #f5f6f8; --linha: #e3e6eb; --texto: #171a20; --suave: #667085; --fraco: #98a2b3;
+  --azul: #2f5bd3; --azul-claro: #eaf0fd; --verde: #17794a; --verde-claro: #e6f4ec;
+  --ambar: #a15c07; --ambar-claro: #fdf3e1; --vermelho: #b42318; --vermelho-claro: #fdeceb;
+  --raio: 10px; --baixo: env(safe-area-inset-bottom, 0px); --cima: env(safe-area-inset-top, 0px);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--fundo); color: var(--texto); font: 16px/1.45 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+       -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; overflow-x: hidden; }
+[hidden] { display: none !important; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; border: 1px solid var(--linha); background: #fff; border-radius: 8px; padding: 9px 14px; min-height: 42px; }
+button:hover { background: var(--faixa); }
+button:disabled { opacity: .5; cursor: default; }
+button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid var(--azul); outline-offset: 1px; }
+button.primario { background: var(--azul); border-color: var(--azul); color: #fff; font-weight: 600; }
+button.primario:hover { background: #2549ad; }
+button.ligado { background: var(--vermelho); border-color: var(--vermelho); color: #fff; }
+h1, h2, h3, p { margin: 0; }
+a { color: var(--azul); text-decoration: none; }
+
+#login { max-width: 360px; margin: 0 auto; padding: calc(12vh + var(--cima)) 24px 24px; display: flex; flex-direction: column; gap: 14px; }
+#login img { border-radius: 16px; }
+#login h1 { font-size: 26px; }
+#login .sub { color: var(--suave); margin-top: -10px; }
+#login label { display: flex; flex-direction: column; gap: 5px; font-weight: 600; font-size: 14px; }
+#login input { font-size: 17px; padding: 12px; font-weight: 400; border: 1px solid var(--linha); border-radius: 8px; }
+#login button { font-size: 17px; padding: 13px; }
+.erro { color: var(--vermelho); min-height: 1.4em; }
+
+#topo { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: calc(8px + var(--cima)) 16px 8px;
+        border-bottom: 1px solid var(--linha); position: sticky; top: 0; background: #fff; z-index: 5; }
+.marca { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 17px; color: var(--texto); }
+.marca img { border-radius: 5px; }
+#topo nav { display: flex; align-items: center; gap: 14px; font-size: 14px; }
+#topo nav button { min-height: 0; padding: 4px 10px; font-size: 13px; color: var(--suave); }
+#aviso { background: var(--ambar-claro); color: var(--ambar); padding: 8px 16px; font-size: 14px; border-bottom: 1px solid #f1dfb8; }
+#apoios { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: center; padding: 8px 16px; font-size: 14px; color: var(--suave);
+          border-bottom: 1px solid var(--linha); background: var(--faixa); }
+#apoios label { display: flex; align-items: center; gap: 5px; cursor: pointer; color: var(--texto); }
+
+#tela { max-width: 680px; margin: 0 auto; padding: 18px 16px calc(40px + var(--baixo)); }
+h2 { font-size: 22px; margin-bottom: 4px; }
+.sub { color: var(--suave); }
+.voltar { display: inline-block; margin-bottom: 10px; font-size: 14px; }
+
+/* Hoje */
+.passo { display: flex; gap: 12px; align-items: center; padding: 14px; border: 1px solid var(--linha); border-radius: var(--raio); margin-top: 12px; }
+.passo .n { width: 30px; height: 30px; border-radius: 50%; background: var(--faixa); color: var(--suave); display: grid; place-items: center; font-weight: 700; flex: none; }
+.passo.feito .n { background: var(--verde-claro); color: var(--verde); }
+.passo .meio { flex: 1; min-width: 0; }
+.passo .meio b { display: block; }
+.passo .meio span { color: var(--suave); font-size: 14px; }
+.passo button { flex: none; }
+.nota { margin-top: 16px; color: var(--suave); font-size: 14px; }
+.caixa { margin-top: 16px; padding: 12px 14px; background: var(--faixa); border-radius: var(--raio); font-size: 14.5px; }
+.caixa.ambar { background: var(--ambar-claro); color: var(--ambar); }
+.caixa.vermelha { background: var(--vermelho-claro); color: var(--vermelho); }
+
+/* a frase */
+.frase { border: 1px solid var(--linha); border-radius: var(--raio); padding: 16px; margin-top: 12px; }
+.ar { font-family: "Segoe UI", "Noto Naskh Arabic", "Geeza Pro", Tahoma, sans-serif; font-size: 34px; line-height: 1.5; direction: rtl; text-align: right; }
+.frase.pequena .ar { font-size: 24px; }
+.lat { font-size: 18px; margin-top: 6px; letter-spacing: .01em; }
+.heb { font-family: "David", "Times New Roman", "SBL Hebrew", serif; font-size: 24px; direction: rtl; text-align: right; margin-top: 4px; line-height: 1.6; }
+.frase.pequena .heb { font-size: 20px; } .frase.pequena .lat { font-size: 16px; }
+.pt { color: var(--suave); margin-top: 6px; }
+.fem { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--linha); }
+.fem .rot { font-size: 12.5px; text-transform: uppercase; letter-spacing: .04em; color: var(--suave); font-weight: 700; }
+.fem .ar { font-size: 26px; }
+.obs { margin-top: 10px; font-size: 14px; padding: 8px 10px; border-radius: 8px; background: var(--azul-claro); }
+.obs.dial { background: var(--faixa); } .obs.duv { background: var(--ambar-claro); color: var(--ambar); }
+.obs b { font-weight: 600; }
+.botoes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.botoes.fim { justify-content: space-between; margin-top: 18px; }
+.conta { color: var(--suave); font-size: 14px; margin-bottom: 4px; }
+.quem { font-size: 13px; color: var(--suave); font-weight: 600; }
+.fala { padding: 10px 12px; border-radius: var(--raio); margin-top: 8px; border: 1px solid var(--linha); }
+.fala.eu { background: var(--azul-claro); border-color: transparent; }
+.fala.agora { outline: 2px solid var(--azul); }
+.fala .ar { font-size: 24px; } .fala .heb { font-size: 19px; } .fala .lat { font-size: 15.5px; }
+.fala .mista { font-size: 17px; line-height: 1.6; }
+.fala.escondida .ar, .fala.escondida .lat, .fala.escondida .heb { filter: blur(7px); }
+
+/* conversa */
+#falar { width: 100%; min-height: 76px; font-size: 19px; font-weight: 600; margin-top: 12px; border-radius: 14px; }
+.estado { margin-top: 12px; font-size: 15px; color: var(--suave); min-height: 1.5em; }
+.estado b { color: var(--texto); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.chips button { min-height: 0; padding: 6px 10px; font-size: 14px; border-radius: 20px; }
+#conversa-texto .fala.aluno { background: var(--faixa); border-color: transparent; color: var(--suave); font-size: 14.5px; }
+.linha-modo { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 10px; font-size: 14.5px; }
+.linha-modo label { display: flex; gap: 6px; align-items: center; cursor: pointer; }
+
+.lista-temas { list-style: none; padding: 0; margin: 12px 0 0; }
+.lista-temas li { padding: 9px 4px; border-bottom: 1px solid var(--linha); display: flex; gap: 10px; }
+.lista-temas li b { width: 28px; color: var(--suave); flex: none; }
+.lista-temas li.feito { color: var(--verde); } .lista-temas li.agora { font-weight: 700; }
+.lista-temas li small { color: var(--fraco); font-weight: 400; }
+table.ler { border-collapse: collapse; width: 100%; margin-top: 12px; font-size: 15px; }
+table.ler td { border-bottom: 1px solid var(--linha); padding: 7px 6px; vertical-align: top; }
+table.ler td:first-child { white-space: nowrap; font-weight: 700; }
+table.ler td.h { font-family: "David", "Times New Roman", serif; font-size: 20px; white-space: nowrap; }
+
+@media (max-width: 480px) {
+  .ar { font-size: 30px; }
+  .passo { flex-wrap: wrap; } .passo button { margin-left: 42px; }
+  #topo nav { gap: 10px; }
+}

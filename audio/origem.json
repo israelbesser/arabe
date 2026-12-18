@@ -1,0 +1,172 @@
+{
+ "d01-p01": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Orus",
+  "texto": "مَرْحَبا"
+ },
+ "d01-p02": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Orus",
+  "texto": "أَهْلين"
+ },
+ "d01-p03": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Orus",
+  "texto": "كِيف"
+ },
+ "d01-p04": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Orus",
+  "texto": "مْنِيح"
+ },
+ "d01-p04-f": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Orus",
+  "texto": "مْنِيحَة"
+ },
+ "d01-p05": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Orus",
+  "texto": "الحَمْدِ لله"
+ },
+ "d01-p06": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Orus",
+  "texto": "أَنا"
+ },
+ "d01-p07": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Orus",
+  "texto": "إِنْتَ"
+ },
+ "d01-p07-f": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Orus",
+  "texto": "إِنْتِ"
+ },
+ "d01-p08": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Orus",
+  "texto": "شُو"
+ },
+ "d01-p09": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Orus",
+  "texto": "إِسِم"
+ },
+ "d01-p10": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Orus",
+  "texto": "شُكْراً"
+ },
+ "d01-p11": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Orus",
+  "texto": "آه"
+ },
+ "d01-p12": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Orus",
+  "texto": "لَأ"
+ },
+ "d01-f01": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Orus",
+  "texto": "كِيف حالَك؟"
+ },
+ "d01-f01-f": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Orus",
+  "texto": "كِيف حالِك؟"
+ },
+ "d01-f02": {
+  "modelo": "gemini-3.8-flash-lite-tts",
+  "voz": "Orus",
+  "texto": "أَنا مْنِيح، الحَمْدِ لله. وإِنْتَ؟"
+ },
+ "d01-f02-f": {
+  "modelo": "gemini-3.8-flash-lite-tts",
+  "voz": "Orus",
+  "texto": "أَنا مْنِيحَة، الحَمْدِ لله. وإِنْتِ؟"
+ },
+ "d01-f03": {
+  "modelo": "gemini-3.8-flash-lite-tts",
+  "voz": "Orus",
+  "texto": "شُو إِسْمَك؟"
+ },
+ "d01-f03-f": {
+  "modelo": "gemini-3.8-flash-lite-tts",
+  "voz": "Orus",
+  "texto": "شُو إِسْمِك؟"
+ },
+ "d01-f04": {
+  "modelo": "gemini-3.8-flash-lite-tts",
+  "voz": "Orus",
+  "texto": "إِسْمي إسْرائيل."
+ },
+ "d01-f05": {
+  "modelo": "gemini-3.8-flash-lite-tts",
+  "voz": "Orus",
+  "texto": "تْشَرَّفْنا."
+ },
+ "d01-f06": {
+  "modelo": "gemini-3.8-flash-lite-tts",
+  "voz": "Orus",
+  "texto": "يَلّا، مَعِ السَّلامِة."
+ },
+ "d01-d01": {
+  "modelo": "gemini-3.8-flash-lite-tts",
+  "voz": "Orus",
+  "texto": "مَرْحَبا!"
+ },
+ "d01-d03": {
+  "modelo": "gemini-3.8-flash-lite-tts",
+  "voz": "Orus",
+  "texto": "مْنِيح، الحَمْدِ لله. وإِنْتَ؟"
+ },
+ "d01-d05": {
+  "modelo": "gemini-3.8-flash-lite-tts",
+  "voz": "Orus",
+  "texto": "أَنا إِسْمي سامي. وإِنْتَ، شُو إِسْمَك؟"
+ },
+ "d01-d07": {
+  "modelo": "gemini-3.8-flash-lite-tts",
+  "voz": "Orus",
+  "texto": "تْشَرَّفْنا. شُكْراً!"
+ },
+ "s-01": {
+  "modelo": "gemini-3.8-flash-lite-tts",
+  "voz": "Orus",
+  "texto": "ما فْهِمْت."
+ },
+ "s-02": {
+  "modelo": "gemini-3.8-flash-lite-tts",
+  "voz": "Orus",
+  "texto": "كَمان مَرَّة."
+ },
+ "s-03": {
+  "modelo": "gemini-3.8-flash-lite-tts",
+  "voz": "Orus",
+  "texto": "شْوَيّ شْوَيّ."
+ },
+ "d01-d02": {
+  "modelo": "gemini-3.8-flash-lite-tts",
+  "voz": "Algieba",
+  "texto": "أَهْلين! كِيف حالَك؟"
+ },
+ "d01-d04": {
+  "modelo": "gemini-3.8-flash-lite-tts",
+  "voz": "Algieba",
+  "texto": "الحَمْدِ لله. شُو إِسْمَك؟"
+ },
+ "d01-d06": {
+  "modelo": "gemini-3.1-flash-tts-preview",
+  "voz": "Algieba",
+  "texto": "إِسْمي إسْرائيل. تْشَرَّفْنا."
+ },
+ "d01-d08": {
+  "modelo": "gemini-3.1-flash-tts-preview",
+  "voz": "Algieba",
+  "texto": "يَلّا، مَعِ السَّلامِة."
+ }
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Árabe</title>
+<meta name="theme-color" content="#ffffff">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Árabe">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/favicon.png">
+<link rel="apple-touch-icon" href="icones/apple-touch-icon.png">
+<link rel="stylesheet" href="app.css?v=1">
+</head>
+<body>
+
+<form id="login" hidden autocomplete="on">
+  <img src="icones/icone-192.png" alt="" width="72" height="72">
+  <h1>Árabe</h1>
+  <p class="sub">Só para o Israel. A mesma conta do app de tarefas.</p>
+  <label>E-mail<input id="login-email" type="email" name="email" autocomplete="username" inputmode="email" required></label>
+  <label>Senha<input id="login-senha" type="password" name="password" autocomplete="current-password" required></label>
+  <button type="submit" class="primario">Entrar</button>
+  <p id="login-erro" class="erro" role="alert"></p>
+</form>
+
+<div id="app" hidden>
+  <header id="topo">
+    <a class="marca" href="#hoje"><img src="icones/icone-192.png" alt="" width="24" height="24">Árabe</a>
+    <nav>
+      <a href="#temas">30 dias</a>
+      <a href="#ler">Como ler</a>
+      <button id="conta" type="button" title="Conta">Sair</button>
+    </nav>
+  </header>
+  <div id="aviso" hidden></div>
+  <div id="apoios" hidden>
+    <span>Mostrar:</span>
+    <label><input type="checkbox" data-apoio="lat"> letras latinas</label>
+    <label><input type="checkbox" data-apoio="heb"> עברית</label>
+    <label><input type="checkbox" data-apoio="pt"> português</label>
+  </div>
+  <main id="tela"></main>
+</div>
+
+<script src="config.js"></script>
+<script src="vendor/supabase.js"></script>
+<script type="module" src="app.js?v=1"></script>
+</body>
+</html>
